@@ -61,8 +61,10 @@ function M.setup(p, config)
       statusline_bg = p.base1,
       statusline_fg = p.fg_alt,
 
-      search_bg    = p.coral,
-      search_fg    = p.bg,
+      search_cur_bg = p.coral,
+      search_bg     = p.base4,
+      search_cur_fg = p.bg,
+      search_fg     = p.fg,
 
       visual       = p.base4,
       

@@ -33,8 +33,8 @@ M.get = function(theme)
 
     -- Search
     Search = { fg = ui.search_fg, bg = ui.search_bg, bold = true },
-    IncSearch = { fg = ui.search_fg, bg = ui.search_bg, bold = true },
-    CurSearch = { fg = ui.search_fg, bg = ui.search_bg, bold = true },
+    IncSearch = { fg = ui.search_fg, bg = ui.search_cur_bg, bold = true },
+    CurSearch = { fg = ui.search_fg, bg = ui.search_cur_bg, bold = true },
     Substitute = { fg = ui.bg, bg = syn.coral },
 
     -- Popup menu
